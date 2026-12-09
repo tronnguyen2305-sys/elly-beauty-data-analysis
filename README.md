@@ -53,3 +53,12 @@ The project includes three interactive dashboard pages:
 ## 6. Project Objectives
 
 To develop business performance dashboards, monitor key performance indicators, understand customer purchasing behavior, and support data-driven business evaluation.
+## Dashboard Preview
+
+![Business Performance Dashboard](Business_Performance.png)
+
+## Full Report
+
+[View Full Power BI Report (PDF)](CV.pdf)
+
+[Download Power BI File (PBIX)](CV.pbix)
