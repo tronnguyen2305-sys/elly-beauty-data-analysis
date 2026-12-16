@@ -59,6 +59,6 @@ To develop business performance dashboards, monitor key performance indicators, 
 
 ## Full Report
 
-[View Full Power BI Report (PDF)](CV.pdf)
+[View Full Power BI Report (PDF)](Elly_Beauty_Dashboard.pdf)
 
-[Download Power BI File (PBIX)](CV.pbix)
+[Download Power BI File (PBIX)](Elly_Beauty_Dashboard.pbix)
